@@ -6,20 +6,27 @@
     <meta name="description" content="Positivus landing page practice project." />
     <title>Positivus — Team SCSS Project</title>
     <link rel="stylesheet" href="/css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
   </head>
   <body>
     <header class="site-header">
       <div class="container site-header__inner">
-        <a class="site-header__logo" href="#" aria-label="Positivus home">Positivus</a>
+        <div class="site-logo">
+          <img class="site-logo__img" src="/assets/page_logo/logo_black.svg" alt="Positivus Logo" width="36" height="36">
+          <a class="site-logo__text" href="#" aria-label="Positivus home">Positivus</a>
+        </div>
         <nav class="site-nav" aria-label="Main navigation">
           <ul class="site-nav__list">
             <li><a class="site-nav__link" href="#about">About us</a></li>
             <li><a class="site-nav__link" href="#services">Services</a></li>
-            <li><a class="site-nav__link" href="#use-cases">Use cases</a></li>
+            <li><a class="site-nav__link" href="#use-cases">Use Cases</a></li>
             <li><a class="site-nav__link" href="#team">Team</a></li>
+            <li><a class="site-nav__link" href="#contact">Contact</a></li>
           </ul>
+          <a class="button button--outline site-header__cta" href="#contact">Request a quote</a>
         </nav>
-        <a class="button button--outline site-header__cta" href="#contact">Request a quote</a>
       </div>
     </header>
 
@@ -28,21 +35,25 @@
       <section class="hero" id="about" aria-labelledby="hero-title">
         <div class="container hero__inner">
           <div class="hero__content">
-            <p class="eyebrow">Digital marketing agency</p>
-            <h1 class="hero__title" id="hero-title">Your placeholder headline goes here</h1>
-            <p class="hero__description">Replace this starter content with the exact text from the Figma design.</p>
+            <h1 class="hero__title" id="hero-title">Navigating the digital landscape for success</h1>
+            <p class="hero__description">Our digital marketing agency helps businesses grow and succeed online through a range of services including SEO, PPC, social media marketing, and content creation.</p>
             <a class="button button--primary" href="#contact">Book a consultation</a>
           </div>
           <div class="hero__media">
             <!-- Replace with the correct Figma asset. -->
-            <img src="/assets/images/hero-placeholder.svg" alt="" />
+            <img src="/assets/images/Illustration.svg" alt="" />
           </div>
         </div>
       </section>
 
       <section class="client-logos" aria-label="Our clients">
         <div class="container client-logos__inner">
-          <!-- Add supplied logo assets here. -->
+          <img src="/assets/company_logos/amazon.svg" alt="Amazon">
+          <img src="/assets/company_logos/dribbble.svg" alt="Dribble">
+          <img src="/assets/company_logos/hubspot.svg" alt="HubSpot">
+          <img src="/assets/company_logos/notion.svg" alt="Notion">
+          <img src="/assets/company_logos/netflix.svg" alt="Netflix">
+          <img src="/assets/company_logos/zoom.svg" alt="Zoom">
         </div>
       </section>
 

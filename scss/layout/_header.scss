@@ -16,7 +16,26 @@
   }
 }
 
+.site-logo {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+
+  &__img {
+    width: 36px;
+    height: 36px;
+  }
+
+  &__text {
+    font-size: 1.75rem;
+    font-weight: 700;
+  }
+}
+
 .site-nav {
+  display: flex;
+  gap: $space-6;
+
   &__list {
     display: flex;
     align-items: center;

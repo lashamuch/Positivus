@@ -5,7 +5,7 @@ $color-accent: #b9ff66;
 $color-muted: #f3f3f3;
 $color-border: #191a23;
 
-$font-body: Arial, sans-serif; // Replace with the exact supplied Figma font.
+$font-body: "Space Grotesk", sans-serif;
 $font-heading: $font-body;
 
 $container-width: 1240px;
@@ -21,7 +21,8 @@ $space-7: 48px;
 $space-8: 64px;
 $space-9: 80px;
 
-$radius-card: 24px;
+$radius-button: 14px;
+$radius-card: 45px;
 $radius-pill: 999px;
 
 $breakpoint-tablet: 900px;
