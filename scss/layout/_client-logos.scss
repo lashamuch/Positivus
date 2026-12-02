@@ -1,0 +1,12 @@
+@use '../abstracts/' as *;
+
+.client-logos {
+    &__inner {
+        display: flex;
+        justify-content: space-between;
+
+        img {
+            filter: brightness(0) saturate(100%);
+        }
+    }
+}
